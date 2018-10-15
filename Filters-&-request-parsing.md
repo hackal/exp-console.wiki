@@ -22,7 +22,7 @@ __Structure of parsed event__ (TimeLineItem.js)
 |errors| __array__ | array of errors (link_to_struct), will be displayed on the item |
 |timestamp| __number__ | used for sorting, is divided by 1000 to match exponea’s format |
 |getId| __function__ | used for used for __parsed item__ and __raw request__ linking |
-|id| __number__ | internal id caching, __do not__ change it 
+|id| __number__ | internal id caching, __do not__ change it |
 
 ## Filters
 
@@ -31,13 +31,14 @@ Filters are simple data and functions which evaluates if the request is okay or 
 ### How to create one
 
 Go to *./devtools/ext/filters.js* and find member ____list__. Append this array by a object which has to includes:
-| name        | type           | description  |
+
+| name  | type | description  |
 |:-------:|:-------:|--------|
 | active | __boolean__ | whether the filter is in use or not |
 | message | __string__ | message which will be displayed when the item won’t pass the filter |
 | params| __string__ or __array__ | name of one or multiple parameters which will be passed to test function |
 |fatal| __boolean__ | true if the mistake is fatal, item's error will have red color |
-|wholeBulk| __boolean__ | __if true__ the the test function will be called only once for one request. __Not__ passing the filter will result in error in all Items that were in a request __if false__ the test function will be called for every item in a request.|
+|wholeBulk| __boolean__ | __if true__ the the test function will be called only once for one request. __Not__ passing the filter will result in error in all Items that were in a request <br>__if false__ the test function will be called for every item in a request.|
 |test| __function__ | used to determined if the __item/request__ passed through the filter. Return __true if__ the item/request passed and __false__ otherwise. The test function needs to have same amount of parameters as you defined in __params__.|
 
 Fuh! Pretty __complicated__? Don’t worry the next example should make it easier to understand.

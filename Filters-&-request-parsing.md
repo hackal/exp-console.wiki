@@ -22,7 +22,7 @@ __Structure of parsed event__ (TimeLineItem.js)
 |errors| __array__ | array of errors (link_to_struct), will be displayed on the item |
 |timestamp| __number__ | used for sorting, is divided by 1000 to match exponea’s format |
 |getId| __function__ | used for used for __parsed item__ and __raw request__ linking |
-|id| __number__ | internal id caching, __do not__ change it |
+|id| __number__ | internal id caching, __do not__ change it 
 
 ## Filters
 

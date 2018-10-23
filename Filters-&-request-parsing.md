@@ -19,7 +19,7 @@ __Structure of parsed event__ (TimeLineItem.js)
 |value| __object__ | general info passing, mainly used for event & update properties |
 |path| __string__ | on which path was the event tracked |
 |host| __string__ | site host |
-|errors| __array__ | array of errors (link_to_struct), will be displayed on the item |
+|errors| __array__ | array of [errors](https://github.com/hackal/exp-console/wiki/Structures#error), will be displayed on the item |
 |timestamp| __number__ | used for sorting, is divided by 1000 to match exponea’s format |
 |getId| __function__ | used for used for __parsed item__ and __raw request__ linking |
 |id| __number__ | internal id caching, __do not__ change it |

@@ -21,6 +21,6 @@ We used this data structure in our app.
 |name|type|description|
 |:-----:|----|----|
 |msg|__string__ |  message that will be displayed on mouse-hovered|
-|fatal|__boolean__| indicates if the error is warning or fatal-error. IF __true__ -> error will be red. Yellow __otherwise__|
+|fatal|__boolean__| indicates if the error is warning or fatal-error. If __true__ -> error will be red. Yellow __otherwise__|
 
 [Described here](https://github.com/hackal/exp-console/wiki/Filters-&-request-parsing#filters).<br>Used in __Events page__ to indicate __Item__ has an error. 

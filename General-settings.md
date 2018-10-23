@@ -16,4 +16,4 @@ data () {
 ```
 2. Everything else is handled by app, that's great!
 
-[Here](https://github.com/hackal/exp-console/wiki/Settings) are described setting as such.
+[Here](https://github.com/hackal/exp-console/wiki/Settings) are described settings as such.

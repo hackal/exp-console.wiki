@@ -1,5 +1,5 @@
 ## logger.js
-A module which makes logging unified (so it can be easily disabled or viewed)<br>
+Module which makes logging unified (so it can be easily disabled or viewed)<br>
 Usage example:
 ```js
 import Log from './ext/logger.js'

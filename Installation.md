@@ -3,7 +3,7 @@
   
 
 To start adding some ingredient into the project let’s set-up your environment.
-1. clone repository this rep
+1. clone [repository](https://github.com/hackal/exp-console)
 2. open cmd
 ```batch 
 cd myProject

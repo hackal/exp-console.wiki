@@ -27,7 +27,7 @@ storage.updateSettings(settings, () => { // save settings
 ## Add new setting
 Every setting section has it's own vue-component.
 There are already two setting sections
-- General
+- [General](https://github.com/hackal/exp-console/wiki/General-settings)
 - Api end points setting
 
 These are the steps to make a new setting section:

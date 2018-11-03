@@ -24,7 +24,7 @@ __Content script__ - Script running on the specific tab has access to a page DOM
 __Web script__ - This script is injected. And runs directly on a page window (can access js variables). Does not have access to a chrome sdk.
 
 ## Logic & flow
-For much more in-depth explanation check this [UML graf](https://drive.google.com/open?id=17YdQz8eZR-TYFardrl5PAnvesMxg13d6)
+For much more in-depth explanation check this [UML graf](https://drive.google.com/open?id=17YdQz8eZR-TYFardrl5PAnvesMxg13d6) open it in __draw.io__
 
 ## Installation
 With that out of our way let's [install](https://github.com/hackal/exp-console/wiki/Installation) the extension and set up our environment

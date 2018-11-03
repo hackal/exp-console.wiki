@@ -1,4 +1,4 @@
-# Most possible failures
+# Most possible failure
 Here is the step by step tutorial (requires debugging skills), what to do if the extension broke
 ## The events aren't tracking properly
 1. Check if you have the current domain in our api-settings by printing the storage in console
